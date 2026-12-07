@@ -1,0 +1,69 @@
+<div align="center">
+
+# Eng. Ibrahim Elghazaly · م. إبراهيم الغزالي
+
+### **AI Solutions Lead @ ELARABY Group | Founder @ Learn AI Academy**
+
+**Enterprise AI Systems · Arabic RAG & Agentic Workflows · Model Context Protocol (MCP) · Live Online AI Training**
+
+[![Official Website](https://img.shields.io/badge/Website-tantajobs.com-FF6B00?style=for-the-badge&logo=googlechrome&logoColor=white)](https://tantajobs.com)
+[![Enterprise AI Services](https://img.shields.io/badge/Enterprise%20Services-Done--For--You%20AI-0B132B?style=for-the-badge)](https://tantajobs.com/services)
+[![AI Curricula](https://img.shields.io/badge/Curricula-Practical%20Tracks-1D4ED8?style=for-the-badge)](https://tantajobs.com/curricula)
+[![Live Workshops](https://img.shields.io/badge/Workshops-Live%20Online-059669?style=for-the-badge)](https://tantajobs.com/workshops)
+
+[![LinkedIn Personal](https://img.shields.io/badge/LinkedIn-Ibrahim%20Elghazaly-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ibrahim-elghazaly-ai/)
+[![LinkedIn Academy](https://img.shields.io/badge/Learn%20AI%20Academy-LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/company/learn-ai-academy-online/)
+[![Facebook](https://img.shields.io/badge/Facebook-Learn%20AI%20Academy-1877F2?style=flat-square&logo=facebook&logoColor=white)](https://www.facebook.com/Learn.AI.Academy)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-%2B20%20109%20803%200332-25D366?style=flat-square&logo=whatsapp&logoColor=white)](https://wa.me/201098030332)
+
+</div>
+
+---
+
+## 👋 About Me | نبذة تعريفية
+
+I am **Eng. Ibrahim Elghazaly (م. إبراهيم الغزالي)**, **AI Solutions Lead @ ELARABY Group** and **Founder @ Learn AI Academy** (`tantajobs.com`).
+
+I design and deploy production-grade **Enterprise AI & Automation systems** across MENA — from secure **Model Context Protocol (MCP)** integrations, **Private Local Arabic RAG**, and **WhatsApp AI CRM Agents** to **AI Data Analytics** and **GenAI Commercial Media Production** — while leading live, practical Arabic AI training programs and corporate workshops worldwide.
+
+<div dir="rtl">
+
+أنا **م. إبراهيم الغزالي** — **قائد حلول الذكاء الاصطناعي في مجموعة العربي (AI Solutions Lead @ ELARABY Group)** ومؤسس **أكاديمية تعلم الذكاء الاصطناعي (Learn AI Academy)**.
+
+أعمل على تصميم وبناء حلول **الذكاء الاصطناعي والأتمتة المؤسسية الجاهزة للإنتاج** للشركات والمنظمات، إلى جانب تقديم **برامج تدريبية وورش عمل تطبيقية أونلاين مباشرة باللغة العربية** للفرق والشركات والأفراد في مصر والخليج والعالم.
+
+</div>
+
+---
+
+## 🚀 Featured Open-Source AI Repositories | أبرز المشاريع مفتوحة المصدر
+
+| Repository | Focus Area | Description (EN / AR) |
+| :--- | :--- | :--- |
+| [**`arabic-whatsapp-crm-ai-agent`**](https://github.com/madonamero8-ship-it/arabic-whatsapp-crm-ai-agent) | Conversational AI & CRM Automation | Bilingual Arabic + English WhatsApp Sales & Customer Support AI Agent with lead qualification, CRM syncing, and automated handoff.<br>**وكيل مبيعات وخدمة عملاء ذكي على واتساب باللغة العربية مع تأهيل العملاء والربط التلقائي مع الـ CRM.** |
+| [**`private-arabic-local-rag`**](https://github.com/madonamero8-ship-it/private-arabic-local-rag) | Private Enterprise Knowledge & RAG | 100% private, on-premise Arabic + English RAG pipeline for sensitive corporate PDFs, SOPs, and internal policies with zero external data leakage.<br>**نظام بحث وإجابة ذكي محلي 100% للمستندات والسياسات العربية والإنجليزية بدون إرسال بيانات الشركة للخارج.** |
+| [**`arabic-data-analyst-ai-agent`**](https://github.com/madonamero8-ship-it/arabic-data-analyst-ai-agent) | Enterprise BI & Data Intelligence | Natural-language Arabic & English AI Data Analyst for Excel/CSV/SQL executive KPIs, anomaly detection, and automated reporting.<br>**محلل بيانات ذكي باللغة العربية والإنجليزية لاستخراج مؤشرات الأداء والتقارير التنفيذية من Excel و SQL.** |
+| [**`mcp-enterprise-business-server`**](https://github.com/madonamero8-ship-it/mcp-enterprise-business-server) | Model Context Protocol (MCP) | Production zero-dependency TypeScript MCP server ("USB-C for Enterprise AI") with read-only SQL guard, CSV profiler, Arabic+English knowledge search & HMAC-SHA256 webhook/n8n dispatcher for Claude, ChatGPT & Cursor.<br>**خادم MCP مؤسسي آمن لربط Claude و Cursor بقواعد البيانات للقراءة فقط وملفات CSV والبحث العربي و n8n.** |
+| [**`genai-arabic-video-studio`**](https://github.com/madonamero8-ship-it/genai-arabic-video-studio) | GenAI Media & Commercial Video | Commercial ad storyboard compiler (Google Veo / Kling AI / Runway prompt packs), RTL Arabic SRT/ASS subtitle engine (Cairo + RLE/LRM safe zones) & deterministic FFmpeg 9:16 / 1:1 / 16:9 exporter.<br>**منصة أتمتة الإعلانات التجارية والفيديوهات العربية القصيرة (Veo / Kling / Runway + ترجمة RTL + FFmpeg).** |
+
+---
+
+## 🛠️ Core Expertise & Enterprise Focus
+
+- **Enterprise AI Architecture & Governance**: Production LLM guardrails, read-only SQL sandboxing, private on-premise RAG, and zero-trust MCP tool design.
+- **Agentic Workflows & n8n Automation**: WhatsApp Business CRM agents, signed HMAC webhooks, ERP/CRM integrations, and human-in-the-loop approvals.
+- **Arabic NLP & Commercial GenAI Media**: Arabic orthographic normalization, RTL captioning pipelines, and multi-engine commercial video automation (Veo, Kling, Runway, FFmpeg).
+- **Corporate & Live Online Training**: Practical, project-based Arabic curricula and executive workshops via **Learn AI Academy**.
+
+---
+
+## 🎓 Work With Me & Learn AI Academy | تواصل معي وأكاديمية تعلم الذكاء الاصطناعي
+
+- 🌐 **Official Website**: [https://tantajobs.com](https://tantajobs.com)
+- 🏢 **Done-For-You Enterprise AI Solutions**: [https://tantajobs.com/services](https://tantajobs.com/services)
+- 📚 **AI Learning Curricula & Tracks**: [https://tantajobs.com/curricula](https://tantajobs.com/curricula)
+- 🎓 **Live Online Workshops**: [https://tantajobs.com/workshops](https://tantajobs.com/workshops)
+- 💬 **International WhatsApp**: [+20 109 803 0332](https://wa.me/201098030332)
+- 💼 **LinkedIn (Personal)**: [https://www.linkedin.com/in/ibrahim-elghazaly-ai/](https://www.linkedin.com/in/ibrahim-elghazaly-ai/)
+- 🏛️ **LinkedIn (Learn AI Academy)**: [https://www.linkedin.com/company/learn-ai-academy-online/](https://www.linkedin.com/company/learn-ai-academy-online/)
+- 📘 **Facebook**: [https://www.facebook.com/Learn.AI.Academy](https://www.facebook.com/Learn.AI.Academy)
