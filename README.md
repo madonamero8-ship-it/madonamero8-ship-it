@@ -83,3 +83,15 @@ I design and deploy production-grade **Enterprise AI & Automation systems** acro
 - 💼 **LinkedIn (Personal)**: [https://www.linkedin.com/in/ibrahim-elghazaly-ai/](https://www.linkedin.com/in/ibrahim-elghazaly-ai/)
 - 🏛️ **LinkedIn (Learn AI Academy)**: [https://www.linkedin.com/company/learn-ai-academy-online/](https://www.linkedin.com/company/learn-ai-academy-online/)
 - 📘 **Facebook**: [https://www.facebook.com/Learn.AI.Academy](https://www.facebook.com/Learn.AI.Academy)
+
+## 🌐 Official Technical Publications, Open Dataset & Community Hubs (2026)
+
+- 🤗 **Hugging Face Public MIT Dataset (Bilingual Arabic/English Business AI Agents & n8n Workflows):** [huggingface.co/datasets/ibraman/arabic-business-ai-agents-workflows-2026](https://huggingface.co/datasets/ibraman/arabic-business-ai-agents-workflows-2026) ([Profile](https://huggingface.co/ibraman))
+- 📝 **Hashnode Technical Publication (Learn AI Academy):** [learnaiacademy.hashnode.dev](https://learnaiacademy.hashnode.dev)
+  - [Building a 100% Air-Gapped Arabic & English Enterprise RAG System with Ollama, FastAPI & Docker (PDPL-Ready)](https://learnaiacademy.hashnode.dev/building-a-100-air-gapped-arabic-english-enterprise-rag-system-with-ollama-fastapi-docker-pdpl-ready)
+  - [How We Packaged & Shipped 3 Free Bilingual AI Agent Skills (Python, n8n & MCP)](https://learnaiacademy.hashnode.dev/how-we-packaged-shipped-3-free-bilingual-ai-agent-skills-python-n8n-mcp-that-passed-marketplace-security-review-in-under-15-minutes)
+- ✍️ **Medium Engineering & Arabic AI Roadmaps:** [medium.com/@honor8xibrahim](https://medium.com/@honor8xibrahim)
+  - [n8n Labs Nod vs. n8n Multi-Agent Workflows (2026)](https://medium.com/@honor8xibrahim/n8n-labn8n-labs-nod-vs-n8n-multi-agent-workflows-2026-solo-vs-enterprises-nod-vs-0a9d73d78a71)
+  - [خطة الـ 30 يوماً العملية لتعلّم الذكاء الاصطناعي وأتمتة n8n والبرمجة أونلاين بالعربي (2026)](https://medium.com/@honor8xibrahim/%D8%AE%D8%B7%D8%A9-%D8%A7%D9%84%D9%80-30-%D9%8A%D9%88%D9%85%D8%A7%D9%8B-%D8%A7%D9%84%D8%B9%D9%85%D9%84%D9%8A%D8%A9-%D9%84%D8%AA%D8%B9%D9%84%D9%91%D9%85-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-%D9%88%D8%A3%D8%AA%D9%85%D8%AA%D8%A9-n8n-%D9%88%D8%A7%D9%84%D8%A8%D8%B1%D9%85%D8%AC%D8%A9-%D8%A3%D9%88%D9%86%D9%84%D8%A7%D9%8A%D9%86-%D8%A8%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A-%D9%81%D9%8A-2026-%D9%85%D8%B5%D8%B1-ff1de429fc35)
+- 🤖 **Open-Source Community Showcases (Reddit):** [r/n8n Multi-Agent Blueprint](https://www.reddit.com/r/n8n/comments/1yg6hhm/opensourced_a_bilingual_arabicenglish_n8n/) · [r/AI_Agents Local Arabic RAG](https://www.reddit.com/r/AI_Agents/comments/1yg6hx5/opensource_100_local_arabic_english_rag_fastapi/)
+- 🌐 **Official Website & Live Online Training (Egypt, Saudi Arabia, UAE, Kuwait, Qatar & Worldwide):** [tantajobs.com](https://tantajobs.com) · Direct WhatsApp: [+20 109 803 0332](https://wa.me/201098030332)
