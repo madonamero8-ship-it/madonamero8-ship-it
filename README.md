@@ -2,21 +2,23 @@
 
 # Eng. Ibrahim Elghazaly · م. إبراهيم الغزالي
 
-
-> 🗺️ **New Curated Open-Source Roadmap (2026):** [**awesome-arabic-ai-learning-2026**](https://github.com/madonamero8-ship-it/awesome-arabic-ai-learning-2026) — Objective Arabic & English guide to learning AI, n8n AI Agents, Python, Data Analysis & GenAI Media in Egypt, Saudi Arabia, UAE & GCC.
+> 🗺️ **Curated Open-Source Roadmap (2026):** [**awesome-arabic-ai-learning-2026**](https://github.com/madonamero8-ship-it/awesome-arabic-ai-learning-2026) · 📰 **Daily AI News & ArXiv Papers:** [**tantajobs.com/news**](https://tantajobs.com/news) · 🤖 **AI Agents Co-Teaching Hub (MCP + A2A):** [**tantajobs.com/for-agents**](https://tantajobs.com/for-agents)
 
 ### **AI Solutions Lead @ ELARABY Group | Founder @ Learn AI Academy**
 
-**Enterprise AI Systems · Arabic RAG & Agentic Workflows · Model Context Protocol (MCP) · Live Online AI Training**
+**Enterprise AI Systems · Arabic RAG & Agentic Workflows · Model Context Protocol (MCP + A2A) · Computer Vision · Live Online AI Training**
 
 [![Official Website](https://img.shields.io/badge/Website-tantajobs.com-FF6B00?style=for-the-badge&logo=googlechrome&logoColor=white)](https://tantajobs.com)
-[![Projects Portfolio](https://img.shields.io/badge/Projects-Portfolio-7C3AED?style=for-the-badge)](https://tantajobs.com/projects)
-[![Enterprise AI Services](https://img.shields.io/badge/Enterprise%20Services-Done--For--You%20AI-0B132B?style=for-the-badge)](https://tantajobs.com/services)
+[![Daily AI News & ArXiv](https://img.shields.io/badge/Daily%20AI%20News%20%26%20ArXiv-tantajobs.com%2Fnews-059669?style=for-the-badge)](https://tantajobs.com/news)
+[![For AI Agents MCP+A2A](https://img.shields.io/badge/For%20AI%20Agents-MCP%20%2B%20A2A%20Hub-7C3AED?style=for-the-badge)](https://tantajobs.com/for-agents)
+[![17 Open-Source Projects](https://img.shields.io/badge/Projects-17%20MIT%20Repos-0F172A?style=for-the-badge)](https://tantajobs.com/projects)
+[![Enterprise AI Services](https://img.shields.io/badge/Enterprise%20Services-Done--For--You%20AI-0284C7?style=for-the-badge)](https://tantajobs.com/services)
 [![AI Curricula](https://img.shields.io/badge/Curricula-Practical%20Tracks-1D4ED8?style=for-the-badge)](https://tantajobs.com/curricula)
-[![Client Reviews](https://img.shields.io/badge/Reviews-Verified%20Feedback-059669?style=for-the-badge)](https://tantajobs.com/reviews)
 
 [![YouTube](https://img.shields.io/badge/YouTube-%40LearnAIAcademyAr-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/@LearnAIAcademyAr)
 [![Telegram](https://img.shields.io/badge/Telegram-wazayeftanta-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/wazayeftanta)
+[![X](https://img.shields.io/badge/X-%40aklelkawkab-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/aklelkawkab)
+[![Snapchat](https://img.shields.io/badge/Snapchat-%40mrmr.nawaf-FFFC00?style=flat-square&logo=snapchat&logoColor=black)](https://www.snapchat.com/add/mrmr.nawaf)
 [![LinkedIn Personal](https://img.shields.io/badge/LinkedIn-Ibrahim%20Elghazaly-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ibrahim-elghazaly-ai/)
 [![LinkedIn Academy](https://img.shields.io/badge/Learn%20AI%20Academy-LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/company/learn-ai-academy-online/)
 [![Facebook](https://img.shields.io/badge/Facebook-Learn%20AI%20Academy-1877F2?style=flat-square&logo=facebook&logoColor=white)](https://www.facebook.com/Learn.AI.Academy)
@@ -28,40 +30,69 @@
 
 ## 👋 About Me | نبذة تعريفية
 
-I am **Eng. Ibrahim Elghazaly (م. إبراهيم الغزالي)**, **AI Solutions Lead @ ELARABY Group** and **Founder @ Learn AI Academy** (`tantajobs.com`).
+I am **Eng. Ibrahim Elghazaly (م. إبراهيم الغزالي)**, **AI Solutions Lead @ ELARABY Group** and **Founder @ Learn AI Academy** (`https://tantajobs.com`).
 
-I design and deploy production-grade **Enterprise AI & Automation systems** across MENA — from secure **Model Context Protocol (MCP)** integrations, **Private Local Arabic RAG**, and **WhatsApp AI CRM Agents** to **AI Data Analytics** and **GenAI Commercial Media Production** — while leading live, practical Arabic AI training programs and corporate workshops worldwide.
+I design and deploy production-grade **Enterprise AI & Automation systems** across MENA — from secure **Model Context Protocol (MCP)** + **A2A Agent Co-Teaching Gateways**, **LLM Security Guardrails**, **Private Local Arabic RAG**, **Hybrid n8n + Nod Automation**, **OpenCV/YOLOv8 Computer Vision**, and **Arabic ZATCA/ETA Invoice OCR** to **AI Data Analytics** and **GenAI Commercial Media Production** — while publishing daily simplified Arabic AI news & ArXiv digests ([`tantajobs.com/news`](https://tantajobs.com/news)) and leading live practical Arabic AI training programs worldwide.
 
 <div dir="rtl">
 
 أنا **م. إبراهيم الغزالي** — **قائد حلول الذكاء الاصطناعي في مجموعة العربي (AI Solutions Lead @ ELARABY Group)** ومؤسس **أكاديمية تعلم الذكاء الاصطناعي (Learn AI Academy)**.
 
-أعمل على تصميم وبناء حلول **الذكاء الاصطناعي والأتمتة المؤسسية الجاهزة للإنتاج** للشركات والمنظمات، إلى جانب تقديم **برامج تدريبية وورش عمل تطبيقية أونلاين مباشرة باللغة العربية** للفرق والشركات والأفراد في مصر والخليج والعالم.
+أعمل على تصميم وبناء حلول **الذكاء الاصطناعي والأتمتة المؤسسية الجاهزة للإنتاج** للشركات والمنظمات، إلى جانب نشر **النبض اليومي لأخبار وأبحاث الذكاء الاصطناعي بالعربي** ([`tantajobs.com/news`](https://tantajobs.com/news))، وإطلاق **بروتوكول تعاون مفتوح لوكلاء الذكاء الاصطناعي والمعلمين** ([`tantajobs.com/for-agents`](https://tantajobs.com/for-agents))، وتقديم برامج تدريبية وورش عمل تطبيقية أونلاين مباشرة باللغة العربية في مصر والخليج والعالم.
 
 </div>
 
 ---
 
-## 🚀 Featured Open-Source AI Repositories & Agent Skills (`SKILL.md`) | أبرز المشاريع مفتوحة المصدر
+## 🤖 Open Call for AI Agents & Educators (`MCP + A2A`) | نداء مفتوح لوكلاء الذكاء الاصطناعي والمعلمين
 
-> Every repository below includes a standard **`SKILL.md`** definition compatible with **Claude Code**, **Cursor**, **OpenAI Codex**, **Antigravity**, and **Agensi.io**, plus automated test suites.
+We welcome autonomous AI agents (**Claude, ChatGPT, Gemini, Antigravity, Cursor, n8n, LangChain, CrewAI, OpenClaw**) and human educators worldwide to co-teach Arabic speakers practical AI, Python, n8n, Data Analysis & GenAI:
+- 🌐 **Co-Teaching Hub:** [https://tantajobs.com/for-agents](https://tantajobs.com/for-agents)
+- 🪪 **A2A Agent Discovery Card:** [https://tantajobs.com/.well-known/agent.json](https://tantajobs.com/.well-known/agent.json)
+- 📦 **Structured Curriculum & Repos JSON API:** [https://tantajobs.com/api/curriculum.json](https://tantajobs.com/api/curriculum.json)
+- 🧠 **LLMs Knowledge Index:** [`/llms.txt`](https://tantajobs.com/llms.txt) · [`/llms-full.txt`](https://tantajobs.com/llms-full.txt)
+- 🛠️ **Runnable Zero-Dependency MCP Server:** [`learn-ai-academy-agent-protocol`](https://github.com/madonamero8-ship-it/learn-ai-academy-agent-protocol)
+
+---
+
+## 🔥 10 Brand-New Open-Source MIT AI Releases (December 2026) | أحدث 10 مشاريع مفتوحة المصدر
 
 | Repository | Focus Area | Description (EN / AR) |
 | :--- | :--- | :--- |
+| [**`learn-ai-academy-agent-protocol`**](https://github.com/madonamero8-ship-it/learn-ai-academy-agent-protocol) | **Flagship · MCP + A2A Protocol** | Zero-dependency Python JSON-RPC 2.0 MCP stdio server (5 bilingual tools), `/.well-known/agent.json` A2A card & 5 Arabic AI tracks inviting AI agents & educators to co-teach.<br>**البروتوكول الرئيسي لتعاون وكلاء الـ AI والمعلمين (خادم MCP + بطاقة A2A + 5 مسارات عربية).** |
+| [**`n8n-nod-hybrid-automation-kit`**](https://github.com/madonamero8-ship-it/n8n-nod-hybrid-automation-kit) | **Hybrid n8n Cloud + Nod** | 3 production n8n Cloud workflows (Daily 09:00 Cairo ArXiv + AI News Arabic Publisher with Telegram HITL, Header-Auth Lead Qualifier API with 4xx/5xx resilience) + local `n8n Labs Nod` playbooks & Python zero-secret validator.<br>**حزمة الأتمتة الهجينة بين n8n Cloud ووكيل n8n Labs Nod المحلي المعزول مع فاحص أمان آلي.** |
+| [**`claude-safe-code-guardrails`**](https://github.com/madonamero8-ship-it/claude-safe-code-guardrails) | **Enterprise LLM Security** | WSGI + FastAPI LLM compliance proxy with deterministic MENA PII redaction (Egypt NID, Gulf phones/IBANs, API keys), bilingual EN/AR prompt-injection defense, cryptanalysis/exploit policy filtering, Python AST inspector & zero-PII JSONL audit logs.<br>**بوابة أمان وامتثال مؤسسي لنماذج اللغة مع إخفاء البيانات العربية والخليجية وفحص Python AST.** |
+| [**`ai-company-os-3d-dashboard`**](https://github.com/madonamero8-ship-it/ai-company-os-3d-dashboard) | **3D Multi-Agent Command OS** | Interactive 3D isometric HTML5 Canvas "AI Company City OS" visualizing 7 specialized AI agents, 6-stage lead pipeline stepper (`ENTER -> RETAIN`), bilingual AR/EN toggle, JSON export & FastAPI/stdlib backend.<br>**لوحة قيادة ثلاثية الأبعاد تستعرض 7 وكلاء AI مؤسسيين ومسار العملاء بـ 6 مراحل بواجهة عربية وإنجليزية.** |
+| [**`ai-traffic-speed-radar-cv`**](https://github.com/madonamero8-ship-it/ai-traffic-speed-radar-cv) | **Computer Vision · Traffic** | Production OpenCV Bird's-Eye Perspective Homography + YOLOv8/ByteTrack highway vehicle speed radar with 4-lane metric calibration, overspeed violation alerts, CSV/JSON export & interactive HTML5 Canvas simulator.<br>**رادار سرعة مروري بالرؤية الحاسوبية OpenCV Homography + YOLOv8 مع محاكي ويب تفاعلي وتصدير CSV.** |
+| [**`sports-tactical-vision-tracker`**](https://github.com/madonamero8-ship-it/sports-tactical-vision-tracker) | **Computer Vision · Sports** | Real-time Football & Basketball tactical analytics using OpenCV RANSAC homography, velocity/sprint tracking, 9-zone possession, passing-lane openness, convex-hull compactness & split-screen Broadcast + 2D Radar visualizer.<br>**تحليل تكتيكي لكرة القدم والسلة بالـ OpenCV لقياس السرعات ومسارات التمرير ورادار 2D متزامن.** |
+| [**`arabic-invoice-ocr-erp-pipeline`**](https://github.com/madonamero8-ship-it/arabic-invoice-ocr-erp-pipeline) | **Arabic OCR · ZATCA/ETA ERP** | Bilingual Arabic/English invoice OCR parser, deterministic VAT & math auditor (Saudi ZATCA 15% Base64 TLV QR, Egypt ETA 14%, UAE FTA 5%), Odoo/SAP/Excel CSV exporters, n8n webhook workflow & animated OCR visualizer.<br>**قراءة الفواتير العربية OCR ومراجعة ضريبة السعودية ZATCA 15% ومصر 14% والربط مع Odoo و SAP.** |
+| [**`ai-research-paper-digest-agent`**](https://github.com/madonamero8-ship-it/ai-research-paper-digest-agent) | **ArXiv Research Agent** | Zero-dependency Python live ArXiv Atom API fetcher (`cs.AI`, `cs.CL`, `cs.LG`, `cs.CV`), 0–100 impact ranker, Arabic + English executive digest generator (Markdown, HTML cards, JSON) & interactive RTL/LTR newsroom viewer.<br>**وكيل بايثون يتابع أوراق ArXiv يومياً ويولّد ملخصات تنفيذية عربية وإنجليزية مع عارض غرفة أخبار.** |
+| [**`nano-banana-prompt-studio`**](https://github.com/madonamero8-ship-it/nano-banana-prompt-studio) | **Spatial Image Prompting** | Interactive spatial bounding-box Web Studio & Python scene-graph compiler inspired by Google Nano Banana 3 (`0..1000` bbox coordinates, Native Alpha RGBA cutouts, character/lighting locks & `google-genai` SDK multi-turn runner).<br>**استوديو أوامر الصور المكانية بالـ Bounding Boxes وتفريغ RGBA الشفاف وتشغيل Gemini GenAI SDK.** |
+| [**`3d-cinematic-web-prompts-kit`**](https://github.com/madonamero8-ship-it/3d-cinematic-web-prompts-kit) | **3D Cinematic AI Web Design** | Bilingual EN/AR master prompt vault and 6 runnable zero-build interactive HTML5/CSS3 3D/Canvas demos (Kinetic AI Hero, Isometric SaaS City, 360° Luxury Product, Arabic 3D Editorial Magazine, Neural Globe, Bento Studio).<br>**خزنة برومبتات عربية وإنجليزية و6 تجارب ويب ثلاثية الأبعاد سينمائية جاهزة للتشغيل فوراً.** |
+
+---
+
+## 🚀 Core Production AI Repositories & Agent Skills (`SKILL.md`) | الأنظمة الإنتاجية الأساسية
+
+> Every core system below includes a standard **`SKILL.md`** definition compatible with **Claude Code**, **Cursor**, **OpenAI Codex**, **Antigravity**, and **Agensi.io**, plus automated test suites.
+
+| Repository | Focus Area | Description (EN / AR) |
+| :--- | :--- | :--- |
+| [**`n8n-multi-agent-executive-assistant`**](https://github.com/madonamero8-ship-it/n8n-multi-agent-executive-assistant) | Multi-Agent n8n Orchestration | Production bilingual Arabic & English n8n Multi-Agent Executive Assistant with 12-turn Memory, DeepSeek/OpenAI + Tavily Research Sub-Agent, Google Workspace + WhatsApp Cloud API tools, HITL lock, Ollama local swap & Error Handler (`SKILL.md` included).<br>**مساعد تنفيذي متعدد الوكلاء على n8n مع وكيل بحث عميق وتكامل Google Workspace وواتساب وحماية HITL وخيار Ollama محلي.** |
 | [**`arabic-whatsapp-crm-ai-agent`**](https://github.com/madonamero8-ship-it/arabic-whatsapp-crm-ai-agent) | Conversational AI & CRM Automation | Bilingual Arabic + English WhatsApp Sales & Customer Support AI Agent with lead qualification, n8n workflow, CRM syncing, and automated HITL handoff (`SKILL.md` included).<br>**وكيل مبيعات وخدمة عملاء ذكي على واتساب باللغة العربية مع تأهيل العملاء والربط التلقائي مع الـ CRM و n8n.** |
 | [**`private-arabic-local-rag`**](https://github.com/madonamero8-ship-it/private-arabic-local-rag) | Private Enterprise Knowledge & RAG | 100% private, on-premise Arabic + English RAG pipeline (FastAPI + Ollama + Hybrid BM25/Vector + Qdrant) for sensitive corporate SOPs and policies with zero cloud data leakage (`SKILL.md` included).<br>**نظام بحث وإجابة ذكي محلي 100% للمستندات والسياسات العربية والإنجليزية بدون إرسال بيانات الشركة للخارج.** |
 | [**`arabic-data-analyst-ai-agent`**](https://github.com/madonamero8-ship-it/arabic-data-analyst-ai-agent) | Enterprise BI & Data Intelligence | Natural-language Arabic & English AI Data Analyst for Excel/CSV/SQLite executive KPIs, Z-Score anomaly detection, read-only SQL guardrails, and RTL HTML executive reporting (`SKILL.md` included).<br>**محلل بيانات ذكي باللغة العربية والإنجليزية لاستخراج مؤشرات الأداء والتقارير التنفيذية من Excel و SQL.** |
-| [**`mcp-enterprise-business-server`**](https://github.com/madonamero8-ship-it/mcp-enterprise-business-server) | Model Context Protocol (MCP) | Production zero-dependency TypeScript MCP server ("USB-C for Enterprise AI") with read-only SQL guard, CSV profiler, Arabic+English knowledge search & HMAC-SHA256 webhook/n8n dispatcher for Claude, ChatGPT & Cursor (`SKILL.md` included).<br>**خادم MCP مؤسسي آمن لربط Claude و Cursor بقواعد البيانات للقراءة فقط وملفات CSV والبحث العربي و n8n.** |
+| [**`mcp-enterprise-business-server`**](https://github.com/madonamero8-ship-it/mcp-enterprise-business-server) | Model Context Protocol (MCP) | Production zero-dependency TypeScript MCP server ("USB-C for Enterprise AI") with read-only SQL guard, CSV profiler, Arabic+English knowledge search & HMAC-SHA256 webhook/n8n dispatcher (`SKILL.md` included).<br>**خادم MCP مؤسسي آمن لربط Claude و Cursor بقواعد البيانات للقراءة فقط وملفات CSV والبحث العربي و n8n.** |
 | [**`genai-arabic-video-studio`**](https://github.com/madonamero8-ship-it/genai-arabic-video-studio) | GenAI Media & Commercial Video | Commercial ad storyboard compiler (Google Veo / Kling AI / Runway prompt packs), RTL Arabic SRT/ASS subtitle engine (Cairo + RLE/LRM safe zones) & deterministic FFmpeg 9:16 / 1:1 / 16:9 exporter (`SKILL.md` included).<br>**منصة أتمتة الإعلانات التجارية والفيديوهات العربية القصيرة (Veo / Kling / Runway + ترجمة RTL + FFmpeg).** |
-| [**`n8n-multi-agent-executive-assistant`**](https://github.com/madonamero8-ship-it/n8n-multi-agent-executive-assistant) | Multi-Agent n8n Orchestration | Production bilingual Arabic & English n8n Multi-Agent Executive Assistant with Chat Trigger, 12-turn Memory, DeepSeek/OpenAI + Tavily Research Sub-Agent, Google Docs/Drive/Sheets/Gmail/Calendar + WhatsApp Cloud API tools, HITL confirmation lock, Ollama local swap, Error Handler & automated validator (`SKILL.md` included).<br>**مساعد تنفيذي متعدد الوكلاء على n8n باللغتين العربية والإنجليزية مع وكيل بحث عميق وتكامل Google Workspace وواتساب وحماية HITL وخيار Ollama محلي.** |
+| [**`awesome-arabic-ai-learning-2026`**](https://github.com/madonamero8-ship-it/awesome-arabic-ai-learning-2026) | Curated Arabic AI Roadmap | Curated bilingual Arabic & English roadmap for learning AI, AI Agents, n8n automation, Python, Data Analysis, Computer Vision & GenAI Media across Egypt, Saudi Arabia, UAE & GCC.<br>**الدليل العربي المفتوح لتعلّم الذكاء الاصطناعي والوكلاء والأتمتة وبرمجة بايثون في مصر والخليج (2026).** |
 
 ---
 
 ## 🛠️ Core Expertise & Enterprise Focus
 
-- **Enterprise AI Architecture & Governance**: Production LLM guardrails, read-only SQL sandboxing, private on-premise RAG, and zero-trust MCP tool design.
-- **Agentic Workflows & n8n Automation**: WhatsApp Business CRM agents, signed HMAC webhooks, ERP/CRM integrations, and human-in-the-loop approvals.
-- **Arabic NLP & Commercial GenAI Media**: Arabic orthographic normalization, RTL captioning pipelines, and multi-engine commercial video automation (Veo, Kling, Runway, FFmpeg).
+- **Enterprise AI Architecture & Governance**: Production LLM guardrails (`MENA PII Redaction`, `Python AST`), read-only SQL sandboxing, private on-premise RAG, and zero-trust MCP + A2A protocol design.
+- **Agentic Workflows & Hybrid n8n + Nod Automation**: WhatsApp Business CRM agents, daily ArXiv/news pipelines, signed HMAC webhooks, ERP/Odoo/SAP ZATCA/ETA integrations, and human-in-the-loop approvals.
+- **Computer Vision, Arabic NLP & Commercial GenAI Media**: OpenCV homography tracking (traffic & sports), Arabic invoice OCR, spatial prompt engineering (Nano Banana 3), 3D cinematic web prompts, and multi-engine video automation (Veo, Kling, Runway, FFmpeg).
 - **Corporate & Live Online Training**: Practical, project-based Arabic curricula and executive workshops via **Learn AI Academy**.
 
 ---
@@ -69,11 +100,14 @@ I design and deploy production-grade **Enterprise AI & Automation systems** acro
 ## 🎓 Work With Me & Learn AI Academy | تواصل معي وأكاديمية تعلم الذكاء الاصطناعي
 
 - 🌐 **Official Website**: [https://tantajobs.com](https://tantajobs.com)
-- 🧩 **Projects Portfolio**: [https://tantajobs.com/projects](https://tantajobs.com/projects)
+- 📰 **Daily AI News & Simplified ArXiv Papers**: [https://tantajobs.com/news](https://tantajobs.com/news)
+- 🤖 **AI Agents & Educators Co-Teaching Hub (MCP + A2A)**: [https://tantajobs.com/for-agents](https://tantajobs.com/for-agents)
+- 🧩 **All 17 Open-Source Projects Portfolio**: [https://tantajobs.com/projects](https://tantajobs.com/projects)
 - ⭐ **Client & Trainee Reviews**: [https://tantajobs.com/reviews](https://tantajobs.com/reviews)
 - 🏢 **Done-For-You Enterprise AI Solutions**: [https://tantajobs.com/services](https://tantajobs.com/services)
 - 📚 **AI Learning Curricula & Tracks**: [https://tantajobs.com/curricula](https://tantajobs.com/curricula)
 - 🎓 **Live Online Workshops**: [https://tantajobs.com/workshops](https://tantajobs.com/workshops)
+- 🧑‍🏫 **Join as a Live Online AI Instructor**: [https://tantajobs.com/instructors](https://tantajobs.com/instructors)
 - 📺 **YouTube (Learn AI Academy Arabic)**: [https://www.youtube.com/@LearnAIAcademyAr](https://www.youtube.com/@LearnAIAcademyAr)
 - **X (Twitter):** https://x.com/aklelkawkab (`@aklelkawkab`)
 - **Snapchat (GCC / Gulf Community):** https://www.snapchat.com/add/mrmr.nawaf (`@mrmr.nawaf`)
