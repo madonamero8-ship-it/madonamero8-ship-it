@@ -2,6 +2,9 @@
 
 # Eng. Ibrahim Elghazaly · م. إبراهيم الغزالي
 
+
+> 🗺️ **New Curated Open-Source Roadmap (2026):** [**awesome-arabic-ai-learning-2026**](https://github.com/madonamero8-ship-it/awesome-arabic-ai-learning-2026) — Objective Arabic & English guide to learning AI, n8n AI Agents, Python, Data Analysis & GenAI Media in Egypt, Saudi Arabia, UAE & GCC.
+
 ### **AI Solutions Lead @ ELARABY Group | Founder @ Learn AI Academy**
 
 **Enterprise AI Systems · Arabic RAG & Agentic Workflows · Model Context Protocol (MCP) · Live Online AI Training**
