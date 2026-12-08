@@ -72,6 +72,8 @@ I design and deploy production-grade **Enterprise AI & Automation systems** acro
 - 📚 **AI Learning Curricula & Tracks**: [https://tantajobs.com/curricula](https://tantajobs.com/curricula)
 - 🎓 **Live Online Workshops**: [https://tantajobs.com/workshops](https://tantajobs.com/workshops)
 - 📺 **YouTube (Learn AI Academy Arabic)**: [https://www.youtube.com/@LearnAIAcademyAr](https://www.youtube.com/@LearnAIAcademyAr)
+- **X (Twitter):** https://x.com/aklelkawkab (`@aklelkawkab`)
+- **Snapchat (GCC / Gulf Community):** https://www.snapchat.com/add/mrmr.nawaf (`@mrmr.nawaf`)
 - ✈️ **Telegram Channel**: [https://t.me/wazayeftanta](https://t.me/wazayeftanta)
 - 💬 **International WhatsApp**: [+20 109 803 0332](https://wa.me/201098030332)
 - 💼 **LinkedIn (Personal)**: [https://www.linkedin.com/in/ibrahim-elghazaly-ai/](https://www.linkedin.com/in/ibrahim-elghazaly-ai/)
