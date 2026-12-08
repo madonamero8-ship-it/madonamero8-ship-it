@@ -74,7 +74,7 @@ I design and deploy production-grade **Enterprise AI & Automation systems** acro
 - 📺 **YouTube (Learn AI Academy Arabic)**: [https://www.youtube.com/@LearnAIAcademyAr](https://www.youtube.com/@LearnAIAcademyAr)
 - **X (Twitter):** https://x.com/aklelkawkab (`@aklelkawkab`)
 - **Snapchat (GCC / Gulf Community):** https://www.snapchat.com/add/mrmr.nawaf (`@mrmr.nawaf`)
-- **Agensi.io AI Agent Skills Marketplace:** https://www.agensi.io/creators/learn-ai-academy (3 Official Free Arabic AI Agent Skills)
+- **Agensi.io AI Agent Skills Marketplace:** https://www.agensi.io/creators/ibr-him (3 Official Free Arabic AI Agent Skills)
 - ✈️ **Telegram Channel**: [https://t.me/wazayeftanta](https://t.me/wazayeftanta)
 - 💬 **International WhatsApp**: [+20 109 803 0332](https://wa.me/201098030332)
 - 💼 **LinkedIn (Personal)**: [https://www.linkedin.com/in/ibrahim-elghazaly-ai/](https://www.linkedin.com/in/ibrahim-elghazaly-ai/)
