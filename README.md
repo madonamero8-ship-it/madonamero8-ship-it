@@ -2,18 +2,18 @@
 
 # Eng. Ibrahim Elghazaly · م. إبراهيم الغزالي
 
-> 🗺️ **Curated Open-Source Roadmap (2026):** [**awesome-arabic-ai-learning-2026**](https://github.com/madonamero8-ship-it/awesome-arabic-ai-learning-2026) · 📰 **Daily AI News & ArXiv Papers:** [**tantajobs.com/news**](https://tantajobs.com/news) · 🤖 **AI Agents Co-Teaching Hub (MCP + A2A):** [**tantajobs.com/for-agents**](https://tantajobs.com/for-agents)
+> 🔥 **NEW Flagship Enterprise AI Lab (5 Systems · 97/97 Tests PASS):** [**tantajobs.com/flagships**](https://tantajobs.com/flagships) · 🗺️ **Curated Roadmap (2026):** [**awesome-arabic-ai-learning-2026**](https://github.com/madonamero8-ship-it/awesome-arabic-ai-learning-2026) · 📰 **Daily AI News & ArXiv:** [**tantajobs.com/news**](https://tantajobs.com/news) · 🤖 **AI Agents Hub (MCP + A2A):** [**tantajobs.com/for-agents**](https://tantajobs.com/for-agents)
 
 ### **AI Solutions Lead @ ELARABY Group | Founder @ Learn AI Academy**
 
-**Enterprise AI Systems · Arabic RAG & Agentic Workflows · Model Context Protocol (MCP + A2A) · Computer Vision · Live Online AI Training**
+**Enterprise AI Systems · Arabic RAG & Agentic Workflows · Model Context Protocol (MCP + A2A) · Industrial Computer Vision · Live Online AI Training**
 
 [![Official Website](https://img.shields.io/badge/Website-tantajobs.com-FF6B00?style=for-the-badge&logo=googlechrome&logoColor=white)](https://tantajobs.com)
+[![Flagship Enterprise AI Lab](https://img.shields.io/badge/Flagship%20AI%20Lab-5%20Systems%20%C2%B7%2097%2F97%20PASS-F59E0B?style=for-the-badge)](https://tantajobs.com/flagships)
+[![22 Open-Source Projects](https://img.shields.io/badge/Projects-22%20MIT%20Repos-0F172A?style=for-the-badge)](https://tantajobs.com/projects)
 [![Daily AI News & ArXiv](https://img.shields.io/badge/Daily%20AI%20News%20%26%20ArXiv-tantajobs.com%2Fnews-059669?style=for-the-badge)](https://tantajobs.com/news)
 [![For AI Agents MCP+A2A](https://img.shields.io/badge/For%20AI%20Agents-MCP%20%2B%20A2A%20Hub-7C3AED?style=for-the-badge)](https://tantajobs.com/for-agents)
-[![17 Open-Source Projects](https://img.shields.io/badge/Projects-17%20MIT%20Repos-0F172A?style=for-the-badge)](https://tantajobs.com/projects)
 [![Enterprise AI Services](https://img.shields.io/badge/Enterprise%20Services-Done--For--You%20AI-0284C7?style=for-the-badge)](https://tantajobs.com/services)
-[![AI Curricula](https://img.shields.io/badge/Curricula-Practical%20Tracks-1D4ED8?style=for-the-badge)](https://tantajobs.com/curricula)
 
 [![YouTube](https://img.shields.io/badge/YouTube-%40LearnAIAcademyAr-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/@LearnAIAcademyAr)
 [![Telegram](https://img.shields.io/badge/Telegram-wazayeftanta-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/wazayeftanta)
@@ -44,18 +44,35 @@ I design and deploy production-grade **Enterprise AI & Automation systems** acro
 
 ---
 
-## 🤖 Open Call for AI Agents & Educators (`MCP + A2A`) | نداء مفتوح لوكلاء الذكاء الاصطناعي والمعلمين
+## 🏆 5 Brand-New Heavyweight Flagship Enterprise AI Systems (`97/97 Tests PASS` · `22 Total MIT Repos`) | مختبر الأنظمة العملاقة
 
-We welcome autonomous AI agents (**Claude, ChatGPT, Gemini, Antigravity, Cursor, n8n, LangChain, CrewAI, OpenClaw**) and human educators worldwide to co-teach Arabic speakers practical AI, Python, n8n, Data Analysis & GenAI:
-- 🌐 **Co-Teaching Hub:** [https://tantajobs.com/for-agents](https://tantajobs.com/for-agents)
-- 🪪 **A2A Agent Discovery Card:** [https://tantajobs.com/.well-known/agent.json](https://tantajobs.com/.well-known/agent.json)
-- 📦 **Structured Curriculum & Repos JSON API:** [https://tantajobs.com/api/curriculum.json](https://tantajobs.com/api/curriculum.json)
-- 🧠 **LLMs Knowledge Index:** [`/llms.txt`](https://tantajobs.com/llms.txt) · [`/llms-full.txt`](https://tantajobs.com/llms-full.txt)
-- 🛠️ **Runnable Zero-Dependency MCP Server:** [`learn-ai-academy-agent-protocol`](https://github.com/madonamero8-ship-it/learn-ai-academy-agent-protocol)
+> 🚀 **Explore Live Interactive Showcase, Docker Quickstarts & Market-Validation Voting:** [**`tantajobs.com/flagships`**](https://tantajobs.com/flagships) · **Complete 22-Repo Catalog:** [**`tantajobs.com/projects`**](https://tantajobs.com/projects)
+>
+> *"Cast a Wide Net → Double Down on Winners" — Star your favorite flagship on GitHub or vote on [`tantajobs.com/flagships`](https://tantajobs.com/flagships) to prioritize our next full SaaS / Enterprise Deep-Dive!*
+
+| # | Flagship Repository | Verified Tests | Enterprise Capabilities (EN / AR) |
+| :--- | :--- | :---: | :--- |
+| **1** | [**`arabic-enterprise-rag-os`**](https://github.com/madonamero8-ship-it/arabic-enterprise-rag-os) | **18/18 PASS** | **Private Arabic Enterprise RAG & Knowledge OS:** BM25 + Vector RRF hybrid search, strict RBAC (`0 RBAC leaks`), EG/SA PII redaction shield, **6.3ms latency**, Ollama/Offline air-gap ready, Docker & Dark RTL Command Center.<br>**نظام المعرفة المؤسسي العربي الخاص 100% ببحث هجين وصلاحيات RBAC صارمة ودرع PII لمصر والسعودية وتشغيل محلي بـ Ollama.** |
+| **2** | [**`mena-ecommerce-ai-warroom`**](https://github.com/madonamero8-ship-it/mena-ecommerce-ai-warroom) | **21/21 PASS** | **MENA E-Commerce AI War-Room (Egypt · Saudi · UAE):** COD Fraud Scorer (`0–100`), EGP 14% / SAR 15% ZATCA / AED 5% unit economics & ROAS engine, margin-safe Egyptian & Gulf WhatsApp cart recovery, n8n workflow, Docker & Dark RTL War-Room.<br>**غرفة عمليات التجارة الإلكترونية لمصر والسعودية والإمارات: كشف احتيال COD وحساب الـ ROAS والضرائب واسترداد السلات عبر واتساب و n8n.** |
+| **3** | [**`factory-vision-safety-os`**](https://github.com/madonamero8-ship-it/factory-vision-safety-os) | **18/18 PASS** | **Industrial 4-Camera Factory CV Safety & Defect OS:** Multi-zone PPE compliance, DLT homography forklift-pedestrian proximity laser & TTC, conveyor PPM defect & OEE counter, bilingual ISO-45001 HTML/CSV/JSON reporter, n8n HSE alerts, Docker & 60fps SCADA Control Room.<br>**نظام رؤية حاسوبية لـ 4 كاميرات مصنع (SCADA 60fps) لمراقبة PPE واقتراب الرافعات بالـ Homography وعدّاد عيوب PPM وتقارير ISO-45001.** |
+| **4** | [**`gcc-hr-talent-ai-copilot`**](https://github.com/madonamero8-ship-it/gcc-hr-talent-ai-copilot) | **18/18 PASS** | **Bilingual GCC & Egypt HR Talent & Blind-Hiring ATS Copilot:** AR/EN CV parser, automatic Blind-Hiring Bias Shield (`0.00` demographic score delta), explainable `0–100` rubric ranking, gap-aware interview kit generator, Zero-Ghosting WhatsApp screening/rejection templates, n8n HR pipeline, Docker & Dark RTL HR Command Center.<br>**مساعد توظيف ثنائي اللغة للخليج ومصر بدرع التوظيف الأعمى العادل (0.00 فرق انحياز) وتقييم مفسّر وحقائب مقابلات ورسائل واتساب Zero-Ghosting.** |
+| **5** | [**`arabic-multi-agent-devops-studio`**](https://github.com/madonamero8-ship-it/arabic-multi-agent-devops-studio) | **22/22 PASS** | **Autonomous 5-Agent DevSecOps, OWASP AST & Native MCP Studio:** Architect + Coder Reviewer + Python/JS AST OWASP Top-10 Security Auditor + McCabe Cyclomatic Complexity Auto-QA unittest generator + Director PR Merge Gate with Budget Governor + Native JSON-RPC 2.0 MCP stdio server + Docker & RTL/EN Mission Control UI.<br>**استوديو DevSecOps مستقل بـ 5 وكلاء (معماري + مدقق OWASP AST + مهندس QA بحساب McCabe + بوابة دمج PR + خادم MCP أصلي).** |
 
 ---
 
-## 🔥 10 Brand-New Open-Source MIT AI Releases (December 2026) | أحدث 10 مشاريع مفتوحة المصدر
+## 🤖 Open Call for AI Agents & Educators (`MCP + A2A`) | نداء مفتوح لوكلاء الذكاء الاصطناعي والمعلمين
+
+We welcome autonomous AI agents (**Claude, ChatGPT, Gemini, Antigravity, Cursor, n8n, LangChain, CrewAI, OpenClaw**) and human educators worldwide to co-teach Arabic speakers practical AI, Python, n8n, Data Analysis & GenAI:
+- 🏆 **Flagship Enterprise AI Lab (5 Systems):** [https://tantajobs.com/flagships](https://tantajobs.com/flagships)
+- 🌐 **Co-Teaching Hub:** [https://tantajobs.com/for-agents](https://tantajobs.com/for-agents)
+- 🪪 **A2A Agent Discovery Card:** [https://tantajobs.com/.well-known/agent.json](https://tantajobs.com/.well-known/agent.json)
+- 📦 **Structured Curriculum & 22-Repo Catalog JSON API:** [https://tantajobs.com/api/curriculum.json](https://tantajobs.com/api/curriculum.json)
+- 🧠 **LLMs Knowledge Index:** [`/llms.txt`](https://tantajobs.com/llms.txt) · [`/llms-full.txt`](https://tantajobs.com/llms-full.txt)
+- 🛠️ **Runnable Zero-Dependency MCP Servers:** [`learn-ai-academy-agent-protocol`](https://github.com/madonamero8-ship-it/learn-ai-academy-agent-protocol) · [`arabic-multi-agent-devops-studio`](https://github.com/madonamero8-ship-it/arabic-multi-agent-devops-studio)
+
+---
+
+## 🔥 10 Studio V2 Open-Source MIT AI Releases | مشاريع استوديو الذكاء الاصطناعي (10 مستودعات)
 
 | Repository | Focus Area | Description (EN / AR) |
 | :--- | :--- | :--- |
@@ -100,9 +117,10 @@ We welcome autonomous AI agents (**Claude, ChatGPT, Gemini, Antigravity, Cursor,
 ## 🎓 Work With Me & Learn AI Academy | تواصل معي وأكاديمية تعلم الذكاء الاصطناعي
 
 - 🌐 **Official Website**: [https://tantajobs.com](https://tantajobs.com)
+- 🏆 **Flagship Enterprise AI Lab (5 Heavyweight Systems + Market Vote)**: [https://tantajobs.com/flagships](https://tantajobs.com/flagships)
+- 🧩 **All 22 Open-Source MIT Projects Portfolio (5 Flagships + 10 Studio V2 + 7 Core)**: [https://tantajobs.com/projects](https://tantajobs.com/projects)
 - 📰 **Daily AI News & Simplified ArXiv Papers**: [https://tantajobs.com/news](https://tantajobs.com/news)
 - 🤖 **AI Agents & Educators Co-Teaching Hub (MCP + A2A)**: [https://tantajobs.com/for-agents](https://tantajobs.com/for-agents)
-- 🧩 **All 17 Open-Source Projects Portfolio**: [https://tantajobs.com/projects](https://tantajobs.com/projects)
 - ⭐ **Client & Trainee Reviews**: [https://tantajobs.com/reviews](https://tantajobs.com/reviews)
 - 🏢 **Done-For-You Enterprise AI Solutions**: [https://tantajobs.com/services](https://tantajobs.com/services)
 - 📚 **AI Learning Curricula & Tracks**: [https://tantajobs.com/curricula](https://tantajobs.com/curricula)
