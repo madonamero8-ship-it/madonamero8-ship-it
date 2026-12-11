@@ -2,6 +2,8 @@
 
 # Eng. Ibrahim Elghazaly · م. إبراهيم الغزالي
 
+> 🎬 **NEW Hands-On Video (Dec 11, 2026):** [**Watch Nano Banana 3 8K Arabic Ads & Transparent PNG Demo on YouTube (`youtu.be/lpwB0XW1vsA`)**](https://youtu.be/lpwB0XW1vsA) · 📖 [**Full Arabic Visual Guide**](https://tantajobs.com/learn/nano-banana-3-arabic-guide) · 📄 [**Official 6-Track 1-on-1 Catalog PDF**](https://tantajobs.com/Learn-AI-Academy-Tracks-Guide.pdf)
+
 > 🔥 **NEW Flagship Enterprise AI Lab (5 Systems · 97/97 Tests PASS):** [**tantajobs.com/flagships**](https://tantajobs.com/flagships) · 🗺️ **Curated Roadmap (2026):** [**awesome-arabic-ai-learning-2026**](https://github.com/madonamero8-ship-it/awesome-arabic-ai-learning-2026) · 📰 **Daily AI News & ArXiv:** [**tantajobs.com/news**](https://tantajobs.com/news) · 🤖 **AI Agents Hub (MCP + A2A):** [**tantajobs.com/for-agents**](https://tantajobs.com/for-agents)
 
 ### **AI Solutions Lead @ ELARABY Group | Founder @ Learn AI Academy**
