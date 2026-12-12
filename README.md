@@ -46,7 +46,20 @@ I design and deploy production-grade **Enterprise AI & Automation systems** acro
 
 ---
 
-## 🏆 5 Brand-New Heavyweight Flagship Enterprise AI Systems (`97/97 Tests PASS` · `22 Total MIT Repos`) | مختبر الأنظمة العملاقة
+## 🚀 NEW Live Commercial Full-Stack AI Systems & Official Student Capstones (`50/50 Pytest PASS` · `4/4 Green CI` · `26 Total MIT Repos`) | الأنظمة التجارية الحية ومشاريع التخرّج للطلاب
+
+> ⚡ **Explore All Live Cloudflare Demos & Student Capstone Blueprints:** [**`tantajobs.com/student-projects`**](https://tantajobs.com/student-projects) · 🐍 **Free Live Python 3.12 Browser Coding Lab:** [**`python-basics-lesson-1`**](https://python-basics-lesson-1.madonamero8.workers.dev/?p=1)
+
+| # | Project & GitHub Repo | Live Interactive Demo (Cloudflare) | Verified Tests & Stack |
+| :--- | :--- | :---: | :--- |
+| **1** | [**`learnai-whatsapp-rag-saas`**](https://github.com/madonamero8-ship-it/learnai-whatsapp-rag-saas) | [**▶ Try Live**](https://rag-whatsapp-saas-demo.madonamero8.workers.dev) | **13/13 Pytest + 8/8 RAG Eval · CI ✓** — FastAPI, SQLAlchemy + Alembic, JWT/RBAC, Arabic/EN Grounded RAG `[doc#id]`, FinOps Cost Guard & n8n Booking Webhook. |
+| **2** | [**`learnai-invoice-ai-automation`**](https://github.com/madonamero8-ship-it/learnai-invoice-ai-automation) | [**▶ Try Live**](https://invoice-ai-automation-demo.madonamero8.workers.dev) | **12/12 Pytest · CI ✓** — FastAPI, SQLAlchemy + Alembic, Saudi ZATCA (15%) / Egypt ETA (14%) / UAE FTA (5%) VAT Discrepancy Auditor, CSV/JSON Export & n8n ERP Pipeline. |
+| **3** | [**`learnai-hr-cv-copilot`**](https://github.com/madonamero8-ship-it/learnai-hr-cv-copilot) | [**▶ Try Live**](https://hr-cv-copilot-demo.madonamero8.workers.dev) | **14/14 Pytest · CI ✓** — FastAPI, SQLAlchemy + Alembic, Blind-Screening MENA PII Guard, Weighted Rubric Scorer & Tailored Bilingual Interview Kit Generator. |
+| **4** | [**`learnai-student-capstone-blueprints`**](https://github.com/madonamero8-ship-it/learnai-student-capstone-blueprints) | [**▶ Try Live**](https://student-capstones.madonamero8.workers.dev) | **11/11 Pytest · CI ✓** — **Official Student Capstone Blueprints & Reference Builds** for all 6 Learn AI Academy 1-on-1 tracks (100% code ownership & GitHub portfolio guarantee). |
+
+---
+
+## 🏆 5 Brand-New Heavyweight Flagship Enterprise AI Systems (`97/97 Tests PASS` · `26 Total MIT Repos`) | مختبر الأنظمة العملاقة
 
 > 🚀 **Explore Live Interactive Showcase, Docker Quickstarts & Market-Validation Voting:** [**`tantajobs.com/flagships`**](https://tantajobs.com/flagships) · **Complete 22-Repo Catalog:** [**`tantajobs.com/projects`**](https://tantajobs.com/projects)
 >
