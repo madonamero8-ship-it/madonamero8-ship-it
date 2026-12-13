@@ -2,6 +2,8 @@
 
 # Eng. Ibrahim Elghazaly · م. إبراهيم الغزالي
 
+> 🏛️ **NEW Executive GCC & Egypt AI ROI & Sovereign RAG Advisor (Dec 2026 · 24/24 Pytest · Green CI):** [**`gcc-executive-ai-roi.madonamero8.workers.dev`**](https://gcc-executive-ai-roi.madonamero8.workers.dev) ([MIT Repo](https://github.com/madonamero8-ship-it/learnai-gcc-executive-roi-rag)) · 🌍 **Regional Executive Hubs:** [**Qatar (Doha / QDPPL)**](https://tantajobs.com/executive-ai-qatar) · [**UAE (Dubai DIFC / ADGM)**](https://tantajobs.com/executive-ai-uae) · [**Saudi Arabia (Riyadh KAFD / SDAIA)**](https://tantajobs.com/executive-ai-saudi) · [**New Cairo & Sheikh Zayed**](https://tantajobs.com/executive-ai-new-cairo)
+
 > 🎬 **NEW Hands-On Video (Dec 11, 2026):** [**Watch Nano Banana 3 8K Arabic Ads & Transparent PNG Demo on YouTube (`youtu.be/lpwB0XW1vsA`)**](https://youtu.be/lpwB0XW1vsA) · 📖 [**Full Arabic Visual Guide**](https://tantajobs.com/learn/nano-banana-3-arabic-guide) · 📄 [**Official 6-Track 1-on-1 Catalog PDF**](https://tantajobs.com/Learn-AI-Academy-Tracks-Guide.pdf)
 
 > 🔥 **NEW Flagship Enterprise AI Lab (5 Systems · 97/97 Tests PASS):** [**tantajobs.com/flagships**](https://tantajobs.com/flagships) · 🗺️ **Curated Roadmap (2026):** [**awesome-arabic-ai-learning-2026**](https://github.com/madonamero8-ship-it/awesome-arabic-ai-learning-2026) · 📰 **Daily AI News & ArXiv:** [**tantajobs.com/news**](https://tantajobs.com/news) · 🤖 **AI Agents Hub (MCP + A2A):** [**tantajobs.com/for-agents**](https://tantajobs.com/for-agents)
@@ -12,7 +14,7 @@
 
 [![Official Website](https://img.shields.io/badge/Website-tantajobs.com-FF6B00?style=for-the-badge&logo=googlechrome&logoColor=white)](https://tantajobs.com)
 [![Flagship Enterprise AI Lab](https://img.shields.io/badge/Flagship%20AI%20Lab-5%20Systems%20%C2%B7%2097%2F97%20PASS-F59E0B?style=for-the-badge)](https://tantajobs.com/flagships)
-[![22 Open-Source Projects](https://img.shields.io/badge/Projects-22%20MIT%20Repos-0F172A?style=for-the-badge)](https://tantajobs.com/projects)
+[![27 Open-Source Projects](https://img.shields.io/badge/Projects-27%20MIT%20Repos-0F172A?style=for-the-badge)](https://tantajobs.com/projects)
 [![Daily AI News & ArXiv](https://img.shields.io/badge/Daily%20AI%20News%20%26%20ArXiv-tantajobs.com%2Fnews-059669?style=for-the-badge)](https://tantajobs.com/news)
 [![For AI Agents MCP+A2A](https://img.shields.io/badge/For%20AI%20Agents-MCP%20%2B%20A2A%20Hub-7C3AED?style=for-the-badge)](https://tantajobs.com/for-agents)
 [![Enterprise AI Services](https://img.shields.io/badge/Enterprise%20Services-Done--For--You%20AI-0284C7?style=for-the-badge)](https://tantajobs.com/services)
@@ -46,7 +48,7 @@ I design and deploy production-grade **Enterprise AI & Automation systems** acro
 
 ---
 
-## 🚀 NEW Live Commercial Full-Stack AI Systems & Official Student Capstones (`50/50 Pytest PASS` · `4/4 Green CI` · `26 Total MIT Repos`) | الأنظمة التجارية الحية ومشاريع التخرّج للطلاب
+## 🚀 NEW Live Commercial Full-Stack AI Systems & Official Student Capstones (`74/74 Pytest PASS` · `5/5 Green CI` · `27 Total MIT Repos`) | الأنظمة التجارية الحية ومشاريع التخرّج للطلاب
 
 > ⚡ **Explore All Live Cloudflare Demos & Student Capstone Blueprints:** [**`tantajobs.com/student-projects`**](https://tantajobs.com/student-projects) · 🐍 **Free Live Python 3.12 Browser Coding Lab:** [**`python-basics-lesson-1`**](https://python-basics-lesson-1.madonamero8.workers.dev/?p=1)
 
@@ -59,7 +61,7 @@ I design and deploy production-grade **Enterprise AI & Automation systems** acro
 
 ---
 
-## 🏆 5 Brand-New Heavyweight Flagship Enterprise AI Systems (`97/97 Tests PASS` · `26 Total MIT Repos`) | مختبر الأنظمة العملاقة
+## 🏆 5 Brand-New Heavyweight Flagship Enterprise AI Systems (`97/97 Tests PASS` · `27 Total MIT Repos`) | مختبر الأنظمة العملاقة
 
 > 🚀 **Explore Live Interactive Showcase, Docker Quickstarts & Market-Validation Voting:** [**`tantajobs.com/flagships`**](https://tantajobs.com/flagships) · **Complete 22-Repo Catalog:** [**`tantajobs.com/projects`**](https://tantajobs.com/projects)
 >
